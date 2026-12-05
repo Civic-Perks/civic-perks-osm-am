@@ -1,10 +1,10 @@
 {
- "schema": "civic-perks.osm-places/country/1/index",
+ "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "AM",
   "name": "Armenia"
  },
- "at": "2026-12-05T07:45:22Z",
+ "at": "2026-12-05T08:03:11Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -24,6 +24,19 @@
  "bytes": 1767285,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 2493,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 2493,
+    "bytes": 253688
+   }
+  ],
+  "bytes": 253688,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
  "repository": "civic-perks-osm-am",
  "repositoryOf": 1,
  "repositoryIndex": 1
