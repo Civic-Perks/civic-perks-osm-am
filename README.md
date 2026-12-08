@@ -79,7 +79,27 @@ The cities and towns this repository names — **3 cities**, **79 towns** and 2,
 | Մեղրի | town | 38.9037 | 46.2441 |
 | Նոյեմբերյան | town | 41.1720 | 44.9965 |
 | Նոյեմբերյան | town | 41.1726 | 44.9987 |
-
-The other 22 towns are in the same files, in name order within their part.
+| Նոր Հաճն | town | 40.2979 | 44.5829 |
+| Նոր Հաճն | town | 40.3007 | 44.5804 |
+| Չարենցավան | town | 40.4019 | 44.6415 |
+| Չարենցավան | town | 40.4030 | 44.6469 |
+| Ջերմուկ | town | 39.8290 | 45.6720 |
+| Ջերմուկ | town | 39.8388 | 45.6713 |
+| Սիսիան | town | 39.5235 | 46.0236 |
+| Սիսիան | town | 39.5237 | 46.0245 |
+| Սպիտակ | town | 40.8343 | 44.2648 |
+| Ստեփանավան | town | 41.0073 | 44.3868 |
+| Ստեփանավան | town | 41.0112 | 44.3845 |
+| Սևան | town | 40.5485 | 44.9572 |
+| Վաղարշապատ | town | 40.1628 | 44.2932 |
+| Վայք | town | 39.6948 | 45.4612 |
+| Վայք | town | 39.6955 | 45.4551 |
+| Վարդենիս | town | 40.1749 | 45.7344 |
+| Վարդենիս | town | 40.1846 | 45.7270 |
+| Վեդի | town | 39.9138 | 44.7225 |
+| Վեդի | town | 39.9190 | 44.7049 |
+| Տաշիր | town | 41.1214 | 44.2842 |
+| Քաջարան | town | 39.1510 | 46.1554 |
+| Քաջարան | town | 39.1537 | 46.1557 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
