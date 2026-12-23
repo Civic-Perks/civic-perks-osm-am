@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.11,"west":44.31,"north":40.12,"east":44.32},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/120585548",40.11413,44.31098,"","amenity/prison"],["node/10909490506",40.11822,44.31565,"","emergency/fire_hydrant"]]}

@@ -4,41 +4,77 @@
   "iso": "AM",
   "name": "Armenia"
  },
- "at": "2026-12-05T08:03:11Z",
+ "at": "2026-12-23T02:37:59Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 16905,
+ "count": 49299,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 8693,
-   "bytes": 899803
+   "count": 10893,
+   "bytes": 899775,
+   "south": 38.8412,
+   "north": 40.1515
   },
   {
    "file": "places/part-0002.json",
-   "count": 8212,
-   "bytes": 867482
+   "count": 10637,
+   "bytes": 899763,
+   "south": 40.1514,
+   "north": 40.1857
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 10180,
+   "bytes": 899782,
+   "south": 40.1856,
+   "north": 40.2226
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 10851,
+   "bytes": 899736,
+   "south": 40.2225,
+   "north": 40.7961
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 6738,
+   "bytes": 566431,
+   "south": 40.796,
+   "north": 41.2847
   }
  ],
- "bytes": 1767285,
+ "bytes": 4165487,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 2493,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 2493,
-    "bytes": 253688
+    "bytes": 253686,
+    "south": 38.8488,
+    "north": 41.2808
    }
   ],
-  "bytes": 253688,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 253686
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T02:37:59Z",
+  "count": 2926,
+  "routes": 125,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-am",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 1868
+ "cells": 6215
 }
